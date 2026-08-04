@@ -1,0 +1,58 @@
+/* Общий фон страницы */
+body {
+  background-color: #7bf178; /* Салатовый фон */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Синий блок с текстом */
+.header {
+  background-color: #0432c7;
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+  padding: 12px 30px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+/* Черный корпус светофора */
+.traffic-light {
+  background-color: #000000;
+  width: 200px;
+  padding: 30px 20px;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px; /* Расстояние между кругами */
+}
+
+/* Общий стиль для всех сигналов */
+.light {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%; /* Превращает квадрат в круг */
+  box-sizing: border-box; /* Учитывает рамку внутри размера */
+}
+
+/* Цвета и рамки конкретных кругов */
+.red {
+  background-color: #e53935;
+  border: 4px solid #7bf178; /* Салатовая обводка */
+}
+
+.yellow {
+  background-color: #ffeb3b;
+  border: 4px solid #7bf178; /* Салатовая обводка */
+}
+
+.green {
+  background-color: #2ecc71;
+  border: 4px solid #2ecc71; /* Обводка в цвет круга */
+}
